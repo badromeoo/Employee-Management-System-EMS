@@ -6,4 +6,5 @@ public interface EmployeeRepository {
     Employee findById(Long id);
 
     void save(Employee employee);
+    int delete (Long id);
 }

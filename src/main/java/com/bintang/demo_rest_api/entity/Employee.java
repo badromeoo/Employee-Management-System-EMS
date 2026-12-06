@@ -4,6 +4,7 @@ public class Employee {
     private Long id;
     private String name;
     private Double salary;
+    private String email;
 
     // Constructor, getter, setter
     public void setId(long id){
@@ -23,5 +24,11 @@ public class Employee {
     }
     public Double getSalary(){
         return this.salary;
+    }
+    public void setEmail (String email){
+    this.email = email;
+    }
+    public String getEmail(){
+    return this.email;
     }
 }

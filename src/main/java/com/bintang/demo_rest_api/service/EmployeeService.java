@@ -5,4 +5,7 @@ public interface EmployeeService {
     Employee getEmployee(Long id);
 
     void createEmployee(Employee employee);
+
+    int deleteEmployee(Long id);
+
 }

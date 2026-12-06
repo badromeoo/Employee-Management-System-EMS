@@ -21,4 +21,10 @@ public class EmployeeServiceImpl implements EmployeeService {
     public void createEmployee(Employee employee) {
         repository.save(employee);
     }
+
+    @Override 
+    public int deleteEmployee(Long id){
+        return repository.delete(id);
+         
+    }
 }
